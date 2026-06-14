@@ -1,0 +1,8 @@
+1. ¿Qué información muestra cada comando?
+Respuesta: uname -a: MINGW64_NT-10.0-26200 DESKTOP-QGQPK48 3.6.6-1cdd4371.x86_64 2026-01-15 22:20 UTC x86_64 Msys
+           whoami: Usuario
+2. ¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+Respuesta:Es útil porque al saber el sistema operativo, versión y arquitectura con uname -a el administrador 
+puede instalar el software correcto, aplicar parches de seguridad específicos y detectar si el servidor tiene 
+vulnerabilidades conocidas. Con whoami confirma con qué usuario y permisos está trabajando, así evita ejecutar 
+comandos destructivos como root por error y se asegura de que nadie más esté usando su sesión.

@@ -1,0 +1,10 @@
+La seguridad digital es clave en plataformas con comunidades porque protege los datos de todos los usuarios. 
+Sin seguridad, cualquiera puede robar contraseñas, suplantar identidades o filtrar información privada y esto 
+destruye la confianza haciendo que la gente deje de participar. Las comunidades participativas dependen de que 
+la gente se sienta segura para opinar y compartir sin miedo. Con medidas como autenticación en dos pasos, roles 
+con permisos y encriptación se evita el acceso no autorizado y se protegen las cuentas. La privacidad garantiza 
+que datos sensibles como teléfono o ubicación no se expongan públicamente. Tener copias de seguridad permite 
+recuperar la información si ocurre un error o ataque. Además, notificar inicios de sesión raros ayuda al usuario 
+a reaccionar rápido. La seguridad mantiene la plataforma estable, confiable y activa para que la 
+comunidad crezca. Sin ella, la comunidad se desintegra por miedo y desconfianza.
+

@@ -1,0 +1,6 @@
+Escribe 5 prácticas de seguridad que deberían aplicarse en una plataforma digital comunitaria, por ejemplo:
+- Dar roles y permisos minimos 
+- Auditoria y logs de actividad
+- Moderación automatica
+- Copias de seguridad periódicas 
+- Cierre de sección automatica por inactividad 
